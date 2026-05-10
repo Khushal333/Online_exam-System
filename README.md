@@ -63,4 +63,3 @@ This project was created for learning and practice purposes
 Admin Panel
 Add Multiple Subjects
 Add Leaderboard
-Add Email Notifications
